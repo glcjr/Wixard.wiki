@@ -1,4 +1,3 @@
-# Application Information
 On this screen you enter the information about your application that you want create a set up for
 
 ![](Images/home.png)
