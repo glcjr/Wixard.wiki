@@ -1,5 +1,7 @@
 **Wixard** is a GUI based app for creating Setups with the Wix Toolset and WixSharp. It will create **MSI**, **Wxs**, and **Exe** setups. 
 
+![](Images/home.png)
+
 With the help of Wixsharp you can do just about anything that you want with the Wix Toolset only without all the XML. Its a framework that uses the c-sharp language.
 
 Wixard creates the c-sharp script for WixSharp and then compiles it and creates the script.
