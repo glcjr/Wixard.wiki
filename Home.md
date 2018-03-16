@@ -5,14 +5,14 @@ With the help of Wixsharp you can do just about anything that you want with the 
 Wixard creates the c-sharp script for WixSharp and then compiles it and creates the script.
 
 With the 0.0.0.3 release, you can add information about:
-the Application
-the Sourcefiles
-Setup Options
-Signing Info
-Features
-Environmental Variables
-Registry INformation
-File Associations
+* the Application
+* the Sourcefiles
+* Setup Options
+* Signing Info
+* Features
+* Environmental Variables
+* Registry INformation
+* File Associations
 Firewall Exceptions
 Users
 Certificates
