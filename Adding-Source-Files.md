@@ -1,4 +1,4 @@
-![](Images\sourcefiles.png)
+![](Images/sourcefiles.png)
 With this you get a list of the files that will be included and installed in your setup. You can a new one by clicking the Add to the right of the list which opens a OpenFile Browser. 
 
 You can add multiple files at a time with a few restrictions. Don't do that to add any of the following, Main Executable, License or Readme. It messes up the script to do that because there's no way for it to tell which one is the correct one of those.
