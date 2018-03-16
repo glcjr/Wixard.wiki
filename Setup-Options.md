@@ -12,7 +12,9 @@ In this section you can make decisions on how you want your setup to behave.
 **Need Net Framework:** This will give you the option to include the Net Requirement and which Framework to install.
 
 **Minimum Net Required:** This the built in id for the Wix toolset. It will cause the install to check for the version of the net to continue
+
 ![](Images/netrequired.png)
 
 **Install Net Framework:** This is the built in id for downloading and installing the Net Framework.
+
 ![](Images/nettoinstall.png)
