@@ -13,7 +13,7 @@ With the 0.0.0.3 release, you can add information about:
 * Environmental Variables
 * Registry INformation
 * File Associations
-Firewall Exceptions
-Users
-Certificates
-And Wix Elements - which lets you do just about anything that you want with Wix Toolset
+* Firewall Exceptions
+* Users
+* Certificates
+* And Wix Elements - which lets you do just about anything that you want with Wix Toolset
