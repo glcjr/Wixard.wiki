@@ -3,9 +3,9 @@
 With Wizard you can set Registry Variables with the setup. These are useful for storing information that you want your application to be able to retrieve later.
 In WixSharp you would create a Registry Value like so
 
-``csharp
+```csharp
 new RegValue(fullSetup, RegistryHive.LocalMachine, "Software\\My Company\\My Product", "Message", "Hello"),
-``
+```
 
 In the above fullSetup is a feature which is optional and not currently available in Wizard. You can however add it in the editor after the script is created.
 The Root is LocalMachine
