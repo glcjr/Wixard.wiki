@@ -1,0 +1,3 @@
+There is some issues still with the compiler. Sometimes a perfectly good script will not compile because it can't find a referenced assembly. The script is still good so it can be copied and pasted in Visual Studio, or other IDE, and add the WixSharp nuget to it and compile it that way.
+
+The Visual Studio editor is of course superior to my attempt at an editor since it has a parser and will highlight errors. So it will help find any typos that are in the script from my sloppy typing in the Script Builder library.
