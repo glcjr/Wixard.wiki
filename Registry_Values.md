@@ -24,3 +24,11 @@ So on this screen you would enter the following:
 **Root** - Finally you need to tell it where in the registry you want your variable to be stored. Current User is default.
 
 ![](Images/rvroot.png)
+
+**Win64** - Whether this should only be installed on a 64 bit system or not
+
+**Never Overwrite** - If it already exists should it replace the value stored there
+
+**Force Create** - Should it force the installer to create the Registry Value
+
+**Force Delete** - Should it make the installer delete when an installation occurs.
